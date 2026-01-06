@@ -6,10 +6,10 @@ import Image from "next/image"
 
 export function Hero() {
   return (
-    <section className="relative w-full h-screen md:min-h-[600px] overflow-hidden">
+    <section className="pb-3 relative w-full h-screen md:min-h-[150] overflow-hidden">
       <Image src="/images/image.png" alt="Amon Victor - Software Engineer" fill className="object-cover object-right" priority />
 
-      <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+      <div className="absolute inset-0 bg-linear-to-r from-black/90 via-black/70 to-transparent"></div>
 
       <div className="relative h-full flex items-center">
         <div className="section-max-width w-full">
@@ -50,11 +50,11 @@ export function Hero() {
                 <p className="text-white/50 text-sm mb-4">Trusted by</p>
                 <div className="flex flex-wrap gap-8 md:gap-12">
                   <div className="space-y-1">
-                    <p className="text-2xl font-bold text-white">10+</p>
+                    <p className="text-2xl font-bold text-white">5+</p>
                     <p className="text-white/60 text-sm">Years Experience</p>
                   </div>
                   <div className="space-y-1">
-                    <p className="text-2xl font-bold text-white">50+</p>
+                    <p className="text-2xl font-bold text-white">40+</p>
                     <p className="text-white/60 text-sm">Projects Completed</p>
                   </div>
                   <div className="space-y-1">
