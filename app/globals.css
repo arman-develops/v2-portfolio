@@ -95,7 +95,7 @@
 
 @layer components {
   .section-padding {
-    @apply py-20 md:py-32 px-4 md:px-8;
+    @apply py-6 md:py-12 px-12 md:px-8;
   }
 
   .section-max-width {
